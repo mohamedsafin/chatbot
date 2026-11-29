@@ -1,0 +1,8 @@
+# Secret API keys - never upload this
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+venv/
+.venv/

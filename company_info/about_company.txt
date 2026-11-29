@@ -1,0 +1,27 @@
+EXAMPLE FILE - replace this with your real company information.
+You can add as many .txt or .md files to this folder as you like
+(for example: services.txt, prices.txt, faq.txt, contact.txt).
+
+== About us ==
+Our Company is a web design agency founded in 2018 in Chennai, India.
+We build websites and online stores for small businesses.
+
+== Services and prices ==
+- Basic website (up to 5 pages): Rs. 15,000
+- Business website (up to 15 pages): Rs. 35,000
+- Online store: starting from Rs. 60,000
+- Monthly maintenance: Rs. 2,000 per month
+
+== Working hours ==
+Monday to Saturday, 9:30 AM to 6:30 PM. Closed on Sundays and public holidays.
+
+== Contact ==
+Phone: +91 00000 00000
+Email: hello@example.com
+
+== FAQ ==
+Q: How long does a website take?
+A: A basic website takes about 7 working days. An online store takes 3 to 4 weeks.
+
+Q: Do you offer refunds?
+A: We take a 50% advance. If you cancel before design work starts, the advance is fully refunded.
